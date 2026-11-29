@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RADIANTÉ — Hair Spirit</title>
-<meta name="description" content="RADIANTÉ Hair Spirit — men's hair care enriched with argan oil & silk protein. Care that defines you.">
+<meta name="description" content="RADIANTÉ Hair Spirit — hair care enriched with argan oil & silk protein. Care that defines you.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300;1,500&family=Manrope:wght@300;400;600&display=swap" rel="stylesheet">
@@ -317,13 +317,13 @@ footer{position:relative;z-index:6;padding:50px clamp(18px,4vw,56px) 60px;displa
 <nav id="nav">
   <a href="#top" class="logo">RADIANTÉ<span>HAIR SPIRIT</span></a>
   <div class="links"><a href="#story">Story</a><a href="#lab">The Bottle</a><a href="#benefits">Benefits</a><a href="#ritual">How to use</a><a href="#shop">Shop</a><a href="#match">Your routine</a></div>
-  <div class="navr"><button class="snd" id="snd">Sound off</button><button class="bagbtn" id="bagbtn" aria-label="Open bag">Bag <b id="cnt">0</b></button></div>
+  <div class="navr"><button class="snd"  id="bagbtn" aria-label="Open bag">Bag <b id="cnt">0</b></button></div>
 </nav>
 
 <header class="hero" id="top">
   <video id="heroVid" autoplay muted loop playsinline preload="auto"></video>
   <div class="hero-in">
-    <div class="eyebrow">MEN'S HAIR CARE</div>
+    <div class="eyebrow">HAIR CARE</div>
     <h1 id="h1" aria-label="RADIANTÉ"></h1>
     <div class="tag">Care that defines you.</div>
     <div class="cta">
@@ -489,7 +489,7 @@ footer{position:relative;z-index:6;padding:50px clamp(18px,4vw,56px) 60px;displa
     <div class="thanks" id="thanks">Thank you — welcome to the spirit. ✦</div>
   </div>
 </section>
-<footer><span>© 2026 RADIANTÉ Hair Spirit</span><span>Men's hair care · 100 ml</span></footer>
+<footer><span>© 2026 RADIANTÉ Hair Spirit</span><span> Hair care · 100 ml</span></footer>
 <div class="ovl" id="ovl"></div>
 <aside class="drawer" id="drawer" aria-label="Shopping bag"><div class="dh"><h3 id="dt">Your bag</h3><button class="x" id="dx" aria-label="Close">×</button></div><div class="db" id="db"></div><div class="df" id="df"></div></aside>
 <div class="toast" id="toast"></div>
@@ -516,8 +516,6 @@ function pickHero(){const land=innerWidth>innerHeight;const src=U(land?'hero-lan
   if(hv.dataset.s!==src){hv.dataset.s=src;hv.poster=U(land?'poster-landscape.jpg':'poster-portrait.jpg');hv.src=src;hv.play().catch(()=>{});}}
 pickHero();addEventListener('resize',pickHero);
 
-/* sound toggle */
-$('#snd').onclick=e=>{hv.muted=!hv.muted;e.target.classList.toggle('on',!hv.muted);e.target.textContent=hv.muted?'Sound off':'Sound on';hv.play().catch(()=>{})};
 
 /* title letters */
 $('#h1').innerHTML=[...'RADIANTÉ'].map((c,i)=>`<span style="animation-delay:${1.6+i*.09}s">${c}</span>`).join('');
