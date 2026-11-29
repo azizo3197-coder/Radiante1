@@ -317,7 +317,7 @@ footer{position:relative;z-index:6;padding:50px clamp(18px,4vw,56px) 60px;displa
 <nav id="nav">
   <a href="#top" class="logo">RADIANTÉ<span>HAIR SPIRIT</span></a>
   <div class="links"><a href="#story">Story</a><a href="#lab">The Bottle</a><a href="#benefits">Benefits</a><a href="#ritual">How to use</a><a href="#shop">Shop</a><a href="#match">Your routine</a></div>
-  <div class="navr"><button class="snd" id="snd">Sound off</button><button class="bagbtn" id="bagbtn" aria-label="Open bag">Bag <b id="cnt">0</b></button></div>
+  <div class="navr"><button class="snd"  id="bagbtn" aria-label="Open bag">Bag <b id="cnt">0</b></button></div>
 </nav>
 
 <header class="hero" id="top">
@@ -516,8 +516,6 @@ function pickHero(){const land=innerWidth>innerHeight;const src=U(land?'hero-lan
   if(hv.dataset.s!==src){hv.dataset.s=src;hv.poster=U(land?'poster-landscape.jpg':'poster-portrait.jpg');hv.src=src;hv.play().catch(()=>{});}}
 pickHero();addEventListener('resize',pickHero);
 
-/* sound toggle */
-$('#snd').onclick=e=>{hv.muted=!hv.muted;e.target.classList.toggle('on',!hv.muted);e.target.textContent=hv.muted?'Sound off':'Sound on';hv.play().catch(()=>{})};
 
 /* title letters */
 $('#h1').innerHTML=[...'RADIANTÉ'].map((c,i)=>`<span style="animation-delay:${1.6+i*.09}s">${c}</span>`).join('');
